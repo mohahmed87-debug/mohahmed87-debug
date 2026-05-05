@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**mohahmed87-debug/mohahmed87-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I’m Mohamed AbdAllah
+Seasoned Professional | Cybersecurity Enthusiast | Python for Security Specialist
 
-Here are some ideas to get you started:
+🛡️ About Me
+I am a dedicated professional with 19 years of market experience, currently focusing on Offensive Security and Penetration Testing. My background in Network Administration (CCNA/MCSA) provides a solid foundation for my transition into cybersecurity. I love building custom security tools and exploring how to break and secure digital systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Arsenal
+Languages: Python (Advanced Automation & Security Scripting), PHP, HTML.
+
+Operating Systems: Strong knowledge in Kali Linux and Windows Server.
+
+Networking: CCNA, MCSA, Network Security.
+
+Security Skills: Penetration Testing, Ethical Hacking, Vulnerability Discovery.
+
+🚀 Current Focus
+📖 Mastering Black Hat Python to develop advanced offensive scripts.
+
+🛠️ Building tools for network scanning, packet sniffing, and automated reconnaissance.
+
+🎯 Preparing for the eJPT certification to validate my technical expertise.
+
+📫 Reach Me
+LinkedIn: www.linkedin.com/in/mohahmed87
+
+Location: Alexandria, Egypt
